@@ -1,0 +1,74 @@
+:root {
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --danger: #ef4444;
+    --bg: #f8fafc;
+    --text: #1e293b;
+    --border: #e2e8f0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', system-ui, sans-serif; }
+
+body { background: var(--bg); color: var(--text); line-height: 1.5; }
+.hidden { display: none !important; }
+
+/* LANDING PAGE */
+.landing-nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 8%; background: white; border-bottom: 1px solid var(--border);
+}
+.logo { font-size: 24px; font-weight: 800; }
+.logo span { color: var(--primary); }
+.nav-links span { margin: 0 15px; cursor: pointer; color: #64748b; font-weight: 500; }
+
+.hero-section {
+    height: calc(100vh - 80px); display: flex; align-items: center; justify-content: center;
+    text-align: center; background: radial-gradient(circle at top right, #eff6ff, #ffffff);
+}
+.status-badge { display: inline-block; padding: 5px 12px; background: #dbeafe; color: var(--primary); border-radius: 20px; font-size: 12px; font-weight: 700; margin-bottom: 20px; }
+.hero-content h1 { font-size: 56px; line-height: 1.1; margin-bottom: 20px; }
+.hero-content h1 span { color: var(--primary); }
+.hero-content p { font-size: 18px; color: #64748b; max-width: 600px; margin: 0 auto 30px; }
+
+/* APP LAYOUT */
+.app-nav { background: white; border-bottom: 1px solid var(--border); padding: 10px 0; position: sticky; top: 0; z-index: 100; }
+.nav-container { width: 92%; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+.menu button { background: none; border: none; padding: 10px 15px; font-weight: 600; color: #64748b; cursor: pointer; }
+.menu button:hover { color: var(--primary); }
+
+.logout-btn { display: flex; align-items: center; gap: 8px; padding: 8px 16px; background: #fff1f2; color: var(--danger); border: 1px solid #fecaca; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.logout-btn:hover { background: var(--danger); color: white; }
+
+.content { padding: 30px 4%; max-width: 1400px; margin: 0 auto; }
+.card { background: white; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 1px 3px rgba(0,0,0,0.05); padding: 20px; }
+
+/* TABLE */
+.section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; }
+#searchBar { padding: 10px 15px; border: 1px solid var(--border); border-radius: 8px; width: 300px; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; padding: 15px; color: #64748b; font-size: 13px; cursor: pointer; border-bottom: 2px solid var(--border); }
+th:hover { color: var(--primary); }
+td { padding: 15px; border-bottom: 1px solid var(--border); font-size: 14px; }
+
+/* FORM */
+.form-container { max-width: 800px; margin: 0 auto; padding: 40px; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 25px; }
+.full-width { grid-column: span 2; }
+.input-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.input-group input, .input-group select { width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 8px; }
+
+/* ANALYTICS */
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 30px; }
+.stat-card { background: white; padding: 25px; border-radius: 12px; border: 1px solid var(--border); }
+.stat-card.accent { border-top: 4px solid var(--primary); }
+.charts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.chart-box { height: 400px; }
+
+/* BUTTONS */
+.btn-primary { background: var(--primary); color: white; border: none; padding: 10px 24px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+.btn-lg { padding: 16px 40px; font-size: 18px; border-radius: 12px; background: var(--primary); color: white; border: none; cursor: pointer; }
+.btn-primary.full { width: 100%; }
+
+/* LOGIN */
+.login-container { height: 100vh; display: flex; align-items: center; justify-content: center; }
+.login-card { width: 380px; background: white; padding: 40px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
